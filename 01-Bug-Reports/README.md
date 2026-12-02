@@ -8,4 +8,4 @@ Each report includes:
 - Steps to reproduce
 - Expected result
 - Actual result
-- Supporting evidence
+- Supporting evidenc
