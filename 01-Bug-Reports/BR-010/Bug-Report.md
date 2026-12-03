@@ -35,8 +35,8 @@ Observed: Once.
 
 Reported by: 3 people — the spreadsheet owner, another user, and myself.
 
-Evidence
+## Evidence
 
-Screenshot:
+**Screenshot:**
 
-"View Evidence" (../../05-Evidence/BR-010-EVIDENCE.jpg)
+[View Evidence](../../05-Evidence/BR-010-EVIDENCE.jpg)
