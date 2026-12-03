@@ -45,8 +45,8 @@ Observed multiple times (approximately 7–8 instances). The issue is still occu
 
 **Evidence 01**
 
-[View Screenshot 01](../../05-Evidence/BR-001-Evidence-01.jpg)
+[View Screenshot 01](../../05-Evidence/BR-001-Evidence-01.jpeg)
 
 **Evidence 02**
 
-[View Screenshot 02](../../05-Evidence/BR-001-Evidence-02.jpg)
+[View Screenshot 02](../../05-Evidence/BR-001-Evidence-02.jpeg)
