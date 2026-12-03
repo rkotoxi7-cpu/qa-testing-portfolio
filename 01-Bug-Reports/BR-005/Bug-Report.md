@@ -44,4 +44,4 @@ Evidence
 
 Gameplay Recording:
 
-"[View Gameplay Recording](https://github.com/user-attachments/assets/ae174d14-fcca-4d21-8623-1bc7c71590dc)" (EVIDENCE_LINK_TO_BE_ADDED)
+"[View Gameplay Recording](https://github.com/user-attachments/assets/ae174d14-fcca-4d21-8623-1bc7c71590dc)"
