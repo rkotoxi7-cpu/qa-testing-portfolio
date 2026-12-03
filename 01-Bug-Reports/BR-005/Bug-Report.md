@@ -4,7 +4,7 @@ Game: Garena Free Fire India / Free Fire MAX
 Game Mode: Not Applicable
 Platform: Android
 Category: Event / Progress Synchronization
-Status: Observed – Not Reported
+Status: Reported - Resolved
 
 Bug Description
 
