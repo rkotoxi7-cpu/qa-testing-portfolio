@@ -30,7 +30,7 @@ The character should be able to move across the rooftop without being blocked by
 
 Frequency
 
-Observed during gameplay twice. 
+Observed twice during gameplay. 
 
 Evidence
 
