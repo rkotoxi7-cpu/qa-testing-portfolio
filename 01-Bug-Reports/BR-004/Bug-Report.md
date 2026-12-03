@@ -38,4 +38,4 @@ Evidence
 
 Screenshot:
 
-"View Evidence" (../../05-Evidence/BR-004-EVIDENCE.jpg)
+[View Evidence](../../05-Evidence/BR-004-EVIDENCE.jpg)
