@@ -40,13 +40,12 @@ The loot box should display the expected items without generating an unexpected 
 Frequency
 
 Observed multiple times (approximately 7–8 instances). The issue is still occurring.
-
 ## Evidence
 
-**Evidence 01**
+**Screenshot 01**
 
-[View Screenshot 01](../../05-Evidence/BR-001-Evidence-01.jpeg)
+[View Evidence 01](../../05-Evidence/BR-001-EVIDENCE-01.jpeg)
 
-**Evidence 02**
+**Screenshot 02**
 
-[View Screenshot 02](../../05-Evidence/BR-001-Evidence-02.jpeg)
+[View Evidence 02](../../05-Evidence/BR-001-EVIDENCE-02.jpeg)
