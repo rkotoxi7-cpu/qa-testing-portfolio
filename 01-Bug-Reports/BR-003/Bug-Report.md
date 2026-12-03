@@ -35,4 +35,4 @@ Evidence
 
 Screenshot:
 
-"View Evidence" (../../05-Evidence/BR-003-EVIDENCE.PNG)
+"View Evidence" (../../05-Evidence/BR-003-EVIDENCE.png)
