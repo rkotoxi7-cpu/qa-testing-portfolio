@@ -1,7 +1,7 @@
 BR-002: Invisible Collision Boundary on Rooftop
 
 Game: Garena Free Fire
-Game Mode: Not recorded
+Game Mode: Battle Royale
 Platform: Android
 Category: Gameplay / Collision
 Status: Reported – Resolved
