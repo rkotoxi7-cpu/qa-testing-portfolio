@@ -7,13 +7,13 @@ I'm interested in software testing, game testing, and bug hunting. I enjoy explo
 
 This portfolio showcases my practical testing work and bug-hunting experience.
 
-Portfolio
+## Portfolio
 
-- "Bug Reports" (./01-Bug-Reports/)
-- "Test Cases" (./02-Test-Cases/)
-- "Test Execution" (./03-Test-Execution/)
-- "Testing Projects" (./04-Testing-Projects/)
-- "Evidence" (./05-Evidence/)
+- [Bug Reports](./01-Bug-Reports/)
+- [Test Cases](./02-Test-Cases/)
+- [Test Execution](./03-Test-Execution/)
+- [Testing Projects](./04-Testing-Projects/)
+- [Evidence](./05-Evidence/)
 
 Skills
 
