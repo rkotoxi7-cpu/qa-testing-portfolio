@@ -1,43 +1,26 @@
-QA Testing Portfolio
 
-Welcome to my QA Testing Portfolio!
+Pramod B.
 
-I'm a B.Sc. Gaming student interested in Software Quality Assurance, Manual Testing, Game Testing, and Bug Hunting.
+B.Sc. Gaming Student | Aspiring QA Tester
 
-I enjoy exploring applications, identifying unexpected behaviour, investigating defects, and documenting reproducible issues.
+I'm interested in software testing, game testing, and bug hunting. I enjoy exploring applications, identifying unexpected behaviour, and documenting bugs with clear reproduction steps and supporting evidence.
 
-About Me
+This portfolio showcases my practical testing work and bug-hunting experience.
 
-- B.Sc. Gaming student
-- Interested in Manual QA and Game QA
-- Practising exploratory testing and regression testing
-- Focused on identifying, reproducing, and documenting bugs
-- Building practical testing experience through independent projects and bug hunting
+Portfolio
 
-Skills & Areas of Interest
+- "Bug Reports" (./01-Bug-Reports/)
+- "Test Cases" (./02-Test-Cases/)
+- "Test Execution" (./03-Test-Execution/)
+- "Testing Projects" (./04-Testing-Projects/)
+- "Evidence" (./05-Evidence/)
 
-- Manual Testing
-- Exploratory Testing
-- Regression Testing
-- Functional Testing
-- Bug Reporting
-- Test Case Design
-- Test Execution
-- Evidence Collection
+Skills
 
-Portfolio Contents
-
-Folder| Description
-01-Bug-Reports| Documented software and game defects
-02-Test-Cases| Test cases and test scenarios
-03-Test-Execution| Test execution records and results
-04-Testing-Projects| Practical testing projects
-05-Evidence| Screenshots and supporting recordings
-
-My Objective
-
-To develop strong practical QA skills, contribute to software quality, and grow as a professional software tester.
+Manual Testing · Exploratory Testing · Game Testing · Bug Reporting · Test Case Design
 
 Contact
 
-GitHub: "rkotoxi7-cpu" (https://github.com/rkotoxi7-cpu)
+- Email: pramod.260012516@jainuniversity.ac.in
+- GitHub: "rkotoxi7-cpu" (https://github.com/rkotoxi7-cpu)
+- Portfolio: "QA Testing Portfolio" (https://github.com/rkotoxi7-cpu/qa-testing-portfolio)
