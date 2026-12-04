@@ -1,9 +1,13 @@
 # Testing Projects
 
-This folder contains 
+This folder contains practical software testing projects.
 
-- Practical software testing projects.
-- Test planning and test case design.
-- Test execution and result documentation.
-- Bug identification and reporting.
-
+Each project may include:
+- Project Overview
+- Application Under Test
+- Testing Scope
+- Testing Approach
+- Test Scenarios
+- Findings and Defects
+- Test Summary
+- Supporting Evidence
