@@ -1,12 +1,8 @@
-# Test Execution
+# Testing Projects
 
-This folder contains records of executed test cases.
+This folder contains 
 
-Each execution record includes:
-- Test Case ID
-- Execution Date
-- Test Environment
-- Actual Result
-- Status (Pass/Fail/Blocked)
-- Defect Reference
-- Evidence
+- Practical software testing projects.
+- Test planning and test case design.
+- Test execution and result documentation.
+- Bug identification and reporting.
