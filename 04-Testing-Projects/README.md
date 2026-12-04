@@ -1,12 +1,9 @@
-# Testing Evidence
+# Testing Projects
 
-This folder contains supporting evidence collected during software testing.
+This folder contains 
 
-Evidence may include:
-- Bug screenshots
-- Screen recordings
-- GIF demonstrations
-- Reproduction evidence
-- Before-and-after comparisons
+- Practical software testing projects.
+- Test planning and test case design.
+- Test execution and result documentation.
+- Bug identification and reporting.
 
-All evidence is organized by project or bug ID.
