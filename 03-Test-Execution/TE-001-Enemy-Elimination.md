@@ -1,7 +1,7 @@
 # TE-001: Enemy Elimination
 
 - **Test Case ID:** TC-001
-- **Execution Date:** 04 December 2026
+
 - **Application:** Garena Free Fire
 - **Test Environment:** Android 16 – Infinix GT 20 Pro
 - **Expected Result:** Enemy player should be eliminated successfully, and the elimination should be reflected in the match statistics.
