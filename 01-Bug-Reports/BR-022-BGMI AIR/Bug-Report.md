@@ -1,6 +1,6 @@
 # AKM Magazine Exceeds Configured Capacity After Reloading Following Respawn
 
-- **Game / Application:** BGMI
+- **Game / Application:** BGMI Air
 - **Game Mode / Feature:** TDM / AKM / Ammunition Management
 - **Platform:** Android
 - **Category:** Functional / Ammunition Management
@@ -14,7 +14,7 @@ For example, after firing two rounds, the ammunition count is 38/120. After relo
 
 ## Steps to Reproduce
 
-1. Enter a TDM match in BGMI.
+1. Enter a TDM match in BGMI Air.
 2. Equip the AKM with the configured 40-round magazine.
 3. Die and respawn.
 4. Immediately perform an action after respawning, such as firing ammunition.
