@@ -31,4 +31,4 @@
 - Berserker kill milestone.
 
 ## Expected Result
-Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Bloodthirty achievement should only be triggered when the player fulfils its required enemy-player elimination condition.
+Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Bloodthirsty achievement should only be triggered when the player fulfils its required enemy-player elimination condition.
