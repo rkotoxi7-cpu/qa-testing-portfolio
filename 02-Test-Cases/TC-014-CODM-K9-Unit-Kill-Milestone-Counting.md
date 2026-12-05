@@ -21,14 +21,14 @@
 5. Observe the number of enemy players eliminated by the player's K9 Unit.
 6. Allow an enemy K9 Unit to approach.
 7. Eliminate the enemy K9 Unit.
-8. Observe whether a kill milestone achievement, such as Berserker, is triggered.
+8. Observe whether a kill milestone achievement, such as Bloodthirsty, is triggered.
 9. Check whether the achievement is incorrectly triggered despite the player not meeting the required enemy-player elimination condition.
 
 ## Test Data
 - Player-controlled K9 Unit.
 - Enemy K9 Unit.
 - Enemy player eliminations.
-- Berserker kill milestone.
+- Bloodthirsty kill milestone.
 
 ## Expected Result
 Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Bloodthirsty achievement should only be triggered when the player fulfils its required enemy-player elimination condition.
