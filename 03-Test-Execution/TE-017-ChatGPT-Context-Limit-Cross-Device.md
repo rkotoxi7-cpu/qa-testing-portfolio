@@ -25,4 +25,4 @@ The conversation's context-limit status should behave consistently across device
 
 ## Related Bug Report
 
-[BR-024 – Context Window Limit Is Inconsistent Across Devices](../../01-Bug-Reports/BR-024-ChatGPT/Bug-Report.md)
+[BR-024 – Context Window Limit Is Inconsistent Across Devices](../01-Bug-Reports/BR-024-ChatGPT/Bug-Report.md)
