@@ -34,4 +34,21 @@ The testing process involved:
 
 ### Test Cases
 
-- [TC-008 – ChatGPT Multiline Text Editing](../../02-Test-Cases/TC-008-ChatGPT-Multiline
+- [TC-008 – ChatGPT Multiline Text Editing](../../02-Test-Cases/TC-008-ChatGPT-Multiline-Text-Editing.md)
+- [TC-017 – Context Limit and Cross-Device Conversation Continuity](../../02-Test-Cases/TC-017-ChatGPT-Context-Limit-Cross-Device-Synchronization.md)
+
+### Test Executions
+
+- [TE-008 – ChatGPT Multiline Text Editing](../../03-Test-Execution/TE-008-ChatGPT-Multiline-Text-Editing.md)
+- [TE-017 – Context Limit Across Devices](../../03-Test-Execution/TE-017-ChatGPT-Context-Limit-Cross-Device.md)
+
+### Bug Reports
+
+- [BR-015 – ChatGPT Multiline Text Editing](../../01-Bug-Reports/BR-015-ChatGPT/Bug-Report.md)
+- [BR-024 – Context Window Limit Is Inconsistent Across Devices](../../01-Bug-Reports/BR-024-ChatGPT/Bug-Report.md)
+
+**Evidence:** Supporting recordings and screenshots are included in the respective test execution and bug report documents.
+
+## 5. Project Notes
+
+This is an independently performed application testing project. The findings represent behaviour observed during my testing and do not represent professional employment experience.
