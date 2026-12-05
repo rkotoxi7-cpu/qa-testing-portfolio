@@ -2,7 +2,7 @@
 
 - **Game / Application:** JAIN Chain Student Portal
 - **Feature:** Attendance / Subject Attendance Details Panel
-- **Platform:** Web
+- **Platform:** Web - Android
 - **Category:** UI / Scrolling
 - **Status:** Observed – Not Reported
 
