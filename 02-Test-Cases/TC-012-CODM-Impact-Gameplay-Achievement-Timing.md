@@ -24,4 +24,4 @@
 Multiplayer gameplay containing enemy eliminations and corresponding achievement or medal notifications.
 
 ## Expected Result
-Achievement notifications should appear after the player performs the corresponding action that earns the achievement. They should not appear before the action occurs.
+Achievement notifications should appear after the player performs the corresponding action that earns the achievement.
