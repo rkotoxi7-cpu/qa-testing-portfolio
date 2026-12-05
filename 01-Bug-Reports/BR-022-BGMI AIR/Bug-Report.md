@@ -8,7 +8,7 @@
 
 ## Bug Description
 
-In BGMI TDM, the AKM loadout is configured with a 40-round magazine. After respawning and performing an action such as firing ammunition, reloading can cause the magazine to exceed its configured capacity.
+In BGMI Air TDM, the AKM loadout is configured with a 40-round magazine. After respawning and performing an action such as firing ammunition, reloading can cause the magazine to exceed its configured capacity.
 
 For example, after firing two rounds, the ammunition count is 38/120. After reloading, it changes to 41/117 instead of the expected 40/118.
 
