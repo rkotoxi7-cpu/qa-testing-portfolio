@@ -1,4 +1,4 @@
-# BR-021: Berserker Achievement Incorrectly Triggered After Enemy K9 Unit Elimination
+# BR-021: Bloodthirsty Achievement Incorrectly Triggered After Enemy K9 Unit Elimination
 
 - **Game / Application:** Call of Duty: Mobile (CODM)
 - **Feature:** Multiplayer / K9 Unit / Kill Milestones
@@ -27,11 +27,11 @@ The achievement appeared again later in the same Impact Gameplay recording. This
 
 ## Actual Result
 
-The Berserker achievement appeared after I eliminated an enemy K9 Unit, despite not having personally fulfilled its required enemy-player elimination condition. The achievement appeared again later in the recording.
+The Bloodthirsty achievement appeared after I eliminated an enemy K9 Unit, despite not having personally fulfilled its required enemy-player elimination condition. The achievement appeared again later in the recording.
 
 ## Expected Result
 
-Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Berserker achievement should only trigger when its required enemy-player elimination condition is fulfilled.
+Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Bloodthirsty achievement should only trigger when its required enemy-player elimination condition is fulfilled.
 
 ## Frequency
 
