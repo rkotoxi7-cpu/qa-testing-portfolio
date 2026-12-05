@@ -11,7 +11,7 @@
 - The player can participate in a Multiplayer match.
 - The player's K9 Unit is available.
 - An enemy K9 Unit can appear during the match.
-- The Berserker milestone requires five enemy player eliminations without dying.
+- The Bloodthirsty milestone requires five enemy player eliminations without dying.
 
 ## Test Steps
 1. Open Call of Duty: Mobile.
@@ -31,4 +31,4 @@
 - Berserker kill milestone.
 
 ## Expected Result
-Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Berserker achievement should only be triggered when the player fulfils its required enemy-player elimination condition.
+Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. The Bloodthirty achievement should only be triggered when the player fulfils its required enemy-player elimination condition.
