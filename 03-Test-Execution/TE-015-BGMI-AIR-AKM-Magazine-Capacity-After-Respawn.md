@@ -1,8 +1,8 @@
 # TE-015: AKM Magazine Capacity After Respawn and Reload
 
 - **Test Case ID:** TC-015
-- **Application:** BGMI
-- **Test Environment:** Android (device and OS version not recorded)
+- **Application:** BGMI Air
+- **Test Environment:** Android 16
 - **Expected Result:** After reloading, the AKM magazine should contain a maximum of 40 rounds, with 118 rounds remaining in reserve.
 
 ## Actual Result
