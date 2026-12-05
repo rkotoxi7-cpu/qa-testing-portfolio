@@ -57,5 +57,10 @@ Observed during the recorded test and repeated zooming actions.
 **Screen Recording:** [View Bug Evidence](https://github.com/user-attachments/assets/718702ed-241b-405b-89ed-fdb37a882447)
 
 ### 10. Related Documentation
-- **Test Case:** TC-018 – Map Spot Count Consistency During Zooming
-- **Test Execution:** TE-018 – Map Spot Count Consistency During Zooming
+### Test Cases
+- [TC-018 – Map Spot Count Consistency During Zooming](../../02-Test-Cases/TC-018-Safer-Streets-Map-Spot-Count-Consistency.md)
+
+### Test Executions
+- [TE-018 – Map Spot Count Consistency During Zooming](../../03-Test-Execution/TE-018-Safer-Streets-Map-Spot-Count-Consistency.md)
+
+
