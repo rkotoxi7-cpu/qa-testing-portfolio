@@ -3,8 +3,8 @@
 - **Test Case ID:** TC-014
 - **Application:** Call of Duty: Mobile (CODM)
 - **Test Environment:** Android
-- **Expected Result:** Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. Berserker should only trigger when its required enemy-player elimination condition is fulfilled.
-- **Actual Result:** The Berserker achievement appeared after I eliminated an enemy K9 Unit, despite not having personally fulfilled the required enemy-player elimination condition. The achievement appeared again later in the Impact Gameplay recording.
+- **Expected Result:** Eliminating an enemy K9 Unit should not count as an enemy player elimination or contribute towards player kill milestones. Bloodthirsty should only trigger when its required enemy-player elimination condition is fulfilled.
+- **Actual Result:** The Bloodthirsty achievement appeared after I eliminated an enemy K9 Unit, despite not having personally fulfilled the required enemy-player elimination condition. The achievement appeared again later in the Impact Gameplay recording.
 - **Execution Status:** FAIL
 
 ## Evidence
