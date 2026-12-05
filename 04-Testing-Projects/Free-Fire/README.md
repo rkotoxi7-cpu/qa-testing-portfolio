@@ -49,11 +49,25 @@ One documented finding involved the character switching between reloading and fo
 
 ## Supporting Documentation
 
-- [Bug Reports](../../01-Bug-Reports/)
-- [Test Cases](../../02-Test-Cases/)
-- [Test Execution](../../03-Test-Execution/)
-- [Evidence](../../05-Evidence/)
+### Test Cases
 
+- [TC-001 – Enemy Elimination](../../02-Test-Cases/TC-001-Enemy-Elimination.md)
+- [TC-002 – Item Collection](../../02-Test-Cases/TC-002-Item-Collection.md)
+- [TC-003 – Follow Teammate](../../02-Test-Cases/TC-003-Follow-Teammate.md)
+- [TC-004 – Automatic Reload](../../02-Test-Cases/TC-004-Automatic-Reload.md)
+- [TC-005 – Automatic Reload While Following Teammate](../../02-Test-Cases/TC-005-Automatic-Reload-While-Following-Teammate.md)
+
+### Bug Reports
+
+See the [Bug Reports](../../01-Bug-Reports/) section.
+
+### Test Execution
+
+See the [Test Execution](../../03-Test-Execution/) section.
+
+### Evidence
+
+See the [Evidence](../../05-Evidence/) section.
 ## Project Notes
 
 This page documents my community bug-hunting experience and independently performed testing activities. It does not represent employment as a professional QA engineer.
