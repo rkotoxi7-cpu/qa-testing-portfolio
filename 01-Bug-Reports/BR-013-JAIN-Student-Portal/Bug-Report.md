@@ -2,7 +2,7 @@
 
 - **Game / Application:** JAIN Chain Student Portal
 - **Feature:** Student Login / CAPTCHA Validation
-- **Platform:** Web
+- **Platform:** Web - Android
 - **Category:** Functional / Authentication
 - **Status:** Reported
 
