@@ -2,19 +2,19 @@
 
 - **Test Case ID:** TC-015
 - **Test Scenario:** Verify that the AKM magazine does not exceed its configured capacity after respawning and reloading in TDM.
-- **Application:** BGMI
+- **Application:** BGMI Air
 - **Feature:** TDM / AKM / Ammunition Management
 - **Test Type:** Functional Testing
 
 ## Preconditions
-- BGMI is installed and accessible.
+- BGMI Air is installed and accessible.
 - The player has selected an AKM loadout with an Extended Magazine.
 - The configured magazine capacity is 40 rounds.
 - Sufficient reserve ammunition is available.
 - The player can participate in a TDM match.
 
 ## Test Steps
-1. Open BGMI and enter a TDM match.
+1. Open BGMI Air and enter a TDM match.
 2. Equip the AKM with the configured 40-round magazine.
 3. Verify that the magazine contains 40 rounds.
 4. Die and respawn.
