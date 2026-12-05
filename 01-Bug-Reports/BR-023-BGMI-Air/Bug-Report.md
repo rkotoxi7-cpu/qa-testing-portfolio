@@ -35,7 +35,7 @@ The character should remain stationary after respawning until the player provide
 
 ## Frequency
 
-Observed during test execution.
+Observed during normal gameplay.
 
 ## Evidence
 
