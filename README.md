@@ -2,7 +2,7 @@
 
 **B.Sc. Gaming Student | Aspiring QA Tester**
 
-[**View / Download My Resume (PDF)**](./06-Resume/Pramod-B-Manual-QA-Tester-Resume-Clickable-Links.pdf)
+[**View / Download My Resume (PDF)**](./06-Resume/Pramod-B-Manual-QA-Tester-Resume-Clickable-Links-Phone-Link%20%281%29.pdf)
 
 I'm interested in software testing, game testing, and bug hunting. I enjoy exploring applications, identifying unexpected behaviour, and documenting bugs with clear reproduction steps and supporting evidence.
 
