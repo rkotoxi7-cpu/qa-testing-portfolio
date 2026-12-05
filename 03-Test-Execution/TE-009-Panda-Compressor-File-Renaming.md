@@ -2,7 +2,7 @@
 
 - **Test Case ID:** TC-009
 - **Application:** Panda Compressor
-- **Test Environment:** Android – Device details not specified
+- **Test Environment:** Android 16 – Infinix GT 20 Pro (X6871)
 - **Expected Result:** After successful replacement, the file should retain the updated filename. The new filename should also appear in the device's gallery or file manager.
 - **Actual Result:** The compressed file successfully replaced the original, and Panda Compressor displayed "Replace complete." However, the filename remained unchanged when checking the file details in the device's album.
 - **Execution Status:** FAIL
