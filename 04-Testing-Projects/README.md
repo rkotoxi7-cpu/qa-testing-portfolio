@@ -22,13 +22,13 @@ The projects include independent exploratory testing, structured test case desig
 
 ### Mobile Applications
 
+- **Google Sheets** – Functional testing.
 - **ChatGPT** – Cross-device conversation behaviour, context-limit handling, and mobile interface testing.
 - **Instagram** – Application behaviour and interface testing.
 - **Panda Compressor** – File compression and output-renaming behaviour.
 
 ### Web Applications
 
-- **Google Sheets** – Functional testing.
 - **JAIN Chain Student Portal** – Student portal functionality and interface testing.
 
 ## 3. External Testing Assignment
