@@ -106,6 +106,7 @@ The testing process included:
 - [TE-002 – Item Collection](../../03-Test-Execution/TE-002-Item-Collection.md)
 - [TE-003 – Follow Teammate](../../03-Test-Execution/TE-003-Follow-Teammate.md)
 - [TE-004 – Automatic Reload](../../03-Test-Execution/TE-004-Automatic-Reload.md)
+- [TE-005 – Follow Teammate with Automatic Reload](../../03-Test-Execution/TE-005-Follow-Teammate-Automatic-Reload.md)
 
 
 ### Bug Reports
