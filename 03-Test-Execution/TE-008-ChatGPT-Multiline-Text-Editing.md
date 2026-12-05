@@ -2,7 +2,7 @@
 
 - **Test Case ID:** TC-008
 - **Application:** ChatGPT
-- **Test Environment:** Web – Browser/device details not specified
+- **Test Environment:** Android 16 – Infinix GT 20 Pro (X6871)
 - **Expected Result:** Backspace should delete only the characters immediately before the cursor. The remaining text should retain its original position and formatting.
 - **Actual Result:** While deleting characters from the newly typed sentence, the text behaves unexpectedly. Characters appear in incorrect positions and may merge with the previous paragraph.
 - **Execution Status:** FAIL
