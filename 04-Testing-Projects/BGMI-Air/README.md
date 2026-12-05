@@ -28,17 +28,7 @@ The testing process involved:
 5. Reproducing unexpected behaviour.
 6. Documenting findings with supporting evidence.
 
-## 4. Identified Bugs
-
-### BR-022 – Incorrect AKM Ammunition Count After Respawn
-
-After respawning, firing two shots and reloading resulted in an unexpected ammunition count of `41/117` instead of the expected `40/118`.
-
-### BR-023 – Character Moves Automatically After Respawning
-
-After respawning, the character continued moving without any movement input until the movement was interrupted.
-
-## 5. Supporting Documentation
+## 4. Supporting Documentation
 
 ### Test Cases
 
@@ -57,6 +47,6 @@ After respawning, the character continued moving without any movement input unti
 
 **Evidence:** Supporting screenshots and recordings are included in the respective test execution and bug report documents.
 
-## 6. Project Notes
+## 5. Project Notes
 
 This is an independently performed mobile game testing project. The findings represent issues observed during my testing and do not represent professional employment experience.
