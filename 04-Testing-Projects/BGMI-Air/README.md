@@ -42,17 +42,17 @@ After respawning, the character continued moving without any movement input unti
 
 ### Test Cases
 
-- [TC-015 – AKM Magazine Capacity After Respawn](../../02-Test-Cases/TC-015-BGMI-AKM-Magazine-Capacity-After-Respawn.md)
+- [TC-015 – AKM Magazine Capacity After Respawn](../../02-Test-Cases/TC-015-BGMI-AIR-AKM-Magazine-Capacity-After-Respawn.md)
 - [TC-016 – Automatic Movement After Respawn](../../02-Test-Cases/TC-016-BGMI-Air-Automatic-Movement-After-Respawn.md)
 
 ### Test Executions
 
-- [TE-015 – AKM Magazine Capacity After Respawn](../../03-Test-Execution/TE-015-BGMI-AKM-Magazine-Capacity-After-Respawn.md)
+- [TE-015 – AKM Magazine Capacity After Respawn](../../03-Test-Execution/TE-015-BGMI-AIR-AKM-Magazine-Capacity-After-Respawn.md)
 - [TE-016 – Automatic Movement After Respawn](../../03-Test-Execution/TE-016-BGMI-Air-Automatic-Movement-After-Respawn.md)
 
 ### Bug Reports
 
-- [BR-022 – Incorrect AKM Ammunition Count After Respawn](../../01-Bug-Reports/BR-022-BGMI-Air/Bug-Report.md)
+- [BR-022 – Incorrect AKM Ammunition Count After Respawn](../../01-Bug-Reports/BR-022-BGMI%20AIR/Bug-Report.md)
 - [BR-023 – Character Moves Automatically After Respawning](../../01-Bug-Reports/BR-023-BGMI-Air/Bug-Report.md)
 
 **Evidence:** Supporting screenshots and recordings are included in the respective test execution and bug report documents.
